@@ -131,7 +131,7 @@ ${tracking}
   const modifiedPages = [
     { route: '/', title: 'Fotógrafo para eventos en Buenos Aires | Frame Estudio', modulePath: '/pages/HomePage.tsx', exportName: 'HomePage', context: 'general', label: 'Consultar fecha por WhatsApp', homeEditorial: true },
     { route: '/fotografo-15-anos-caba-gba/', title: 'Fotógrafo para 15 años en Buenos Aires | Frame Estudio', modulePath: '/pages/QuincePage.tsx', exportName: 'QuincePage', context: 'quince', label: 'Estoy organizando un 15', homeEditorial: true },
-    { route: '/eventos-corporativos-buenos-aires/', title: 'Fotografía y video para eventos corporativos en Buenos Aires', modulePath: '/pages/CorporativosPage.tsx', exportName: 'CorporativosPage', context: 'corporate', label: 'Solicitar cobertura' },
+    { route: '/eventos-corporativos-buenos-aires/', title: 'Fotógrafo de eventos corporativos en Buenos Aires | Frame', modulePath: '/pages/CorporativosPage.tsx', exportName: 'CorporativosPage', context: 'corporate', label: 'Solicitar cobertura', metaDescription: 'Fotografía para congresos, conferencias y eventos de empresa en CABA y GBA. Consultá por cobertura fotográfica, video resumen y fotos para prensa.' },
     { route: '/fotografia-video-casamientos-buenos-aires/', title: 'Fotógrafo para casamientos en Buenos Aires | Frame Estudio', modulePath: '/pages/CasamientosPage.tsx', exportName: 'CasamientosPage', context: 'wedding', label: 'Consultar casamiento', metaDescription: 'Fotografía y video para casamientos, bodas civiles, ceremonias y fiestas en Buenos Aires, CABA, Capital Federal y GBA. Consultá disponibilidad.', schemaDescription: 'Fotografía y video para casamientos, bodas civiles, ceremonias y fiestas.' },
     { route: '/video-para-eventos-buenos-aires/', title: 'Video para eventos en Buenos Aires | Frame Estudio', modulePath: '/pages/VideoEventosPage.tsx', exportName: 'VideoEventosPage', context: 'video', label: 'Consultar video para mi evento', metaDescription: 'Filmación profesional para eventos sociales y corporativos en Buenos Aires, CABA, Capital Federal, GBA y Zona Norte. Videos resumen, reels y cobertura audiovisual.' },
     { route: '/contacto/', title: 'Contacto y Presupuesto | Frame Estudio', modulePath: '/pages/ContactoPage.tsx', exportName: 'ContactoPage', context: 'contact', label: 'Pedir propuesta por WhatsApp', homeEditorial: true, metaDescription: 'Consultá por fotografía y video para eventos en CABA y Buenos Aires. Escribinos por WhatsApp y contanos tipo de evento, fecha y zona.' },
@@ -183,7 +183,8 @@ ${tracking}
   sitemap = sitemap.replace(/<url>[\s\S]*?<\/url>/g, entry => modifiedRoutes.some(route => entry.includes(`<loc>${origin}${route}</loc>`)) ? entry.replace(/<lastmod>[^<]+<\/lastmod>/, '<lastmod>2026-09-12</lastmod>') : entry);
   // Pages changed after 2026-09-12 keep their real date, and case pages list their photos for Google Images.
   const LASTMOD_OVERRIDES = {
-    '/eventos-corporativos-buenos-aires/': '2026-10-22',
+    '/fotografo-15-anos-caba-gba/': '2026-12-01',
+    '/eventos-corporativos-buenos-aires/': '2026-12-01',
     '/fotografia-video-casamientos-buenos-aires/': '2026-10-22',
     '/sesion-de-fotos-buenos-aires/': '2026-10-22',
     ...Object.fromEntries(BLOG_ARTICLES.map(article => [`/blog/${article.slug}/`, article.modifiedIso ?? article.publishedIso])),

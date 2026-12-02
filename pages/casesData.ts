@@ -253,7 +253,7 @@ export const CASES: CaseStudy[] = [
       title: '¿Tu empresa participa en un evento?',
       text: 'Cubrimos conferencias, ferias, stands, charlas y premiaciones en Buenos Aires, CABA y GBA, con fotografía, video y piezas para redes.',
       links: [
-        { label: 'Ver el servicio de eventos corporativos', href: '/eventos-corporativos-buenos-aires/' },
+        { label: 'Fotografía para congresos y eventos corporativos', href: '/eventos-corporativos-buenos-aires/' },
         { label: 'Ver video para eventos', href: '/video-para-eventos-buenos-aires/' },
       ],
     },

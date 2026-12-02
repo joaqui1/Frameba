@@ -6,6 +6,7 @@ import { WhatsAppLink } from '../components/WhatsAppLink';
 import { GoogleRating } from '../components/GoogleRating';
 import { RelatedServices } from '../components/RelatedServices';
 import { DesktopOnlyImage, MobileOnlyImage } from '../components/DesktopOnlyImage';
+import { QUINCE_COVERAGE_REFERENCE } from './quincePricing';
 
 const INTRO =
   'Fotos, video y reels de tu fiesta de 15, y un book antes de la fiesta. Una estética moderna, natural y cuidada.';
@@ -207,6 +208,21 @@ export const QuincePage: React.FC = () => {
         </div>
       </SectionBlock>
 
+      <SectionBlock title="Precio de fotografía para una fiesta de 15" altBg>
+        <div className="max-w-3xl space-y-4 text-base leading-relaxed text-zinc-400 md:text-lg">
+          <p>
+            Como referencia de {QUINCE_COVERAGE_REFERENCE.period}, unas {QUINCE_COVERAGE_REFERENCE.hours} horas de cobertura
+            fotográfica cuestan <strong>{QUINCE_COVERAGE_REFERENCE.price}</strong>. Incluye selección, edición y entrega digital de las fotos.
+          </p>
+          <p>
+            El presupuesto final depende de la fecha, el salón y el cronograma. Si querés sumar video, reels o un book previo,
+            cotizamos cada opción por separado. En la{' '}
+            <a href="/blog/cuanto-cuesta-fotografo-15-anos-buenos-aires/" className={linkClass}>guía de precios para 15 años</a>{' '}
+            podés ver qué cambia el costo y cómo comparar presupuestos.
+          </p>
+        </div>
+      </SectionBlock>
+
       <SectionBlock title="Book de 15 años y sesión previa" className="home-editorial-book">
         <div className="max-w-5xl border border-zinc-800/70 bg-zinc-900/45 p-6 md:p-9">
           <p className="mb-8 max-w-3xl text-base leading-relaxed text-zinc-400 md:text-lg">
@@ -254,8 +270,7 @@ export const QuincePage: React.FC = () => {
             ))}
           </div>
           <p className="mt-8 text-sm leading-relaxed text-zinc-400">
-            Antes de pedir presupuesto, mirá la <a href="/blog/cuanto-cuesta-fotografo-15-anos-buenos-aires/" className={linkClass}>guía de precios para 15 años</a>,
-            las <a href="/blog/fotos-que-no-pueden-faltar-fiesta-15/" className={linkClass}>fotos que no pueden faltar</a> y
+            Antes de pedir presupuesto, mirá las <a href="/blog/fotos-que-no-pueden-faltar-fiesta-15/" className={linkClass}>fotos que no pueden faltar</a> y
             cómo trabajamos el <a href="/video-para-eventos-buenos-aires/" className={linkClass}>video para la fiesta</a>.
           </p>
         </div>

@@ -123,7 +123,7 @@ export const CorporativosPage: React.FC = () => {
             </div>
             <h1 className="home-editorial-title frame-book-editorial-title frame-corporate-events-title">Fotógrafo para eventos corporativos <span>en Buenos Aires</span></h1>
             <p className="home-editorial-description frame-book-editorial-description">
-              Foto, video y reels de conferencias, lanzamientos y eventos de empresa, con material listo para comunicar.
+              Fotografía para congresos, conferencias y lanzamientos en CABA y GBA. Sumá video resumen y reels según lo que tu equipo necesite publicar.
             </p>
             <div className="frame-book-editorial-actions">
               <WhatsAppLink context="corporate" showIcon={false} className="home-editorial-cta">
@@ -185,6 +185,19 @@ export const CorporativosPage: React.FC = () => {
         title="Ekoparty 2026: foto y video para una empresa de ciberseguridad"
         text="Cubrimos la participación de una empresa en Ekoparty, una de las conferencias de hacking y ciberseguridad más importantes de Latinoamérica: su stand, charlas, la competencia CTF y la premiación en el escenario principal."
       />
+
+      <SectionBlock title="Fotografía para congresos y conferencias">
+        <div className="max-w-3xl space-y-4 text-base leading-relaxed text-zinc-400 md:text-lg">
+          <p>
+            Coordinamos el recorrido con la agenda para cubrir las charlas, los paneles, las preguntas del público y el networking.
+            Si hay stands, sponsors o salas simultáneas, definimos de antemano qué momentos cubrir y cuántas personas hacen falta.
+          </p>
+          <p>
+            Si tu equipo de prensa o redes necesita publicar durante la jornada, podemos cotizar una primera selección de fotos
+            editadas durante el evento y acordar el plazo de entrega de la galería completa.
+          </p>
+        </div>
+      </SectionBlock>
 
       <SectionBlock title="Fotos y video para fiestas de fin de año de empresa" eyebrow="Noviembre y diciembre">
         <div className="grid max-w-6xl gap-10 lg:grid-cols-[1.1fr_1fr]">
